@@ -1,0 +1,6 @@
+:concurrency: 5
+
+:schedule:
+  fetch_listing_job:
+    cron: '0 0 * * *'
+    class: FetchListingJob
